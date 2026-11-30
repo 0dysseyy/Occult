@@ -41,7 +41,7 @@ const VEIL_DB = [
     issueNum: "012",
     title: "Pulsations(Empreintes)",
     date: "OCT 2026",
-    tags: ["Music"],
+    tags: ["Photography"],
     excerpt: "When the human body itself becomes a musical instrument",
     url: "veil_012.html",
     image: IMG_012,
