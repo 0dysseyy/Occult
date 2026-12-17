@@ -22,7 +22,7 @@ const VEIL_DB = [
     title: "I am not only the bearer of my consequences, but of yours too",
     date: "Dec 2026",
     tags: ["Film"], 
-    excerpt: null,
+    excerpt: "The world is heavy enought.",
     url: "veil_016.html",
     image: IMG_016,
     isCurrent: true,
